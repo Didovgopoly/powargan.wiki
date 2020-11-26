@@ -1,0 +1,11 @@
+## List of pages
+1. [Food-sites](Food-sites)
+1. [Data sets](data-sets)
+1. [Papers](Papers)
+1. [Text embeddings (Bert)](Text-embeddings-RuBERT)
+1. [Инструкция по vast.ai](Инструкция-по-vast.ai)
+1. [RuBERT finetuning](RuBERT-finetuning)
+1. [Чекпойнты модели](Чекпойнты-модели)
+1. [W2V эмбеддинги шагов рецептов](W2V-300-text-embeddings)
+1. [Resnet feature extractor](Resnet-feature-extractor)
+1. [Attention-based Association Model](Attention-based-Association-Model)
