@@ -1,4 +1,4 @@
-[Notebook]Attention-based_association_model [![Open in colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Didovgopoly/powargan/blob/master/src/model/Attention-based_association_model.ipynb)
+Attention-based_association_model notebook [![Open in colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Didovgopoly/powargan/blob/master/src/model/Attention-based_association_model.ipynb)
 
 [Pretrained Resnet](https://drive.google.com/file/d/1C8Pi9NRpBKd6eVsMUrRW5STja2aRZJwM/view?usp=sharing)
 
