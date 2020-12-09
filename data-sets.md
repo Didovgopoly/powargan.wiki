@@ -10,6 +10,9 @@
 ## povar.ru
 - https://drive.google.com/file/d/1la5bW58tzfN1ErIgAR8qQCdqPjKRroCO/view?usp=sharing
 
+## eda.ru + povar.ru
+- https://drive.google.com/file/d/15YnVwez09ikuRCZMcKzL2CdThitjXB3e/view?usp=sharing
+
 структура:
 ```
 {dataset_name}_filtered.csv
