@@ -11,6 +11,6 @@
 1. Обучал только этот слой с lr 3e-4
 1. Разморозил всю сеть и обучал сначала с lr 3e-4, затем с lr 1e-4 - в итоге accuracy ~ 83%
 
-Обновленные resnet, обученные на:
+Обновленные resnet (eda_ru + povar_ru), обученные на:
 1. Тайтлах и ингредиентах - https://drive.google.com/file/d/1udslmO77CcvKKnfY7y-NkbleqC0QsfOz/view?usp=sharing
 2. Шагах рецепта - https://drive.google.com/file/d/1qjQW3MUfOc46bEYPIzeFT1wXqJfEIEPJ/view?usp=sharing
